@@ -3,9 +3,9 @@
 
 ![MengWuHui Homepage](images/homepage.png)
 
-A PHP/MySQL pet adoption and rehoming web platform (**MengWuHui**) featuring adopter pre-screening, adoption experience sharing, view-count tracking, **password encryption (hashing)**, and a Flask-served TensorFlow pet recommendation system.
+A PHP/MySQL pet adoption and rehoming web platform (**MengWuHui**) featuring adopter pre-screening, adoption experience sharing, view-count tracking, password encryption (hashing), and a Flask-served TensorFlow pet recommendation system.
 
-> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough on YouTube](https://drive.google.com/file/d/1PlyVm-kHe8xRpgzHhrYddblZbIfxJJaj/view?usp=sharing)
+> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough](https://drive.google.com/file/d/1PlyVm-kHe8xRpgzHhrYddblZbIfxJJaj/view?usp=sharing)
 
 ---
 
