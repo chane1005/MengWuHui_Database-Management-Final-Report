@@ -5,7 +5,7 @@
 
 A PHP/MySQL pet adoption and rehoming web platform (**MengWuHui**) featuring adopter pre-screening, adoption experience sharing, view-count tracking, **password encryption (hashing)**, and a Flask-served TensorFlow pet recommendation system.
 
-> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough on YouTube](https://youtu.be/BBZo2q6WNC4)
+> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough on YouTube](https://drive.google.com/file/d/1PlyVm-kHe8xRpgzHhrYddblZbIfxJJaj/view?usp=sharing)
 
 ---
 
@@ -306,4 +306,4 @@ Drafting the initial EER diagram and relational schema intuitively without suffi
 
 ## 12. Demo Video
 
-* **YouTube Walkthrough:** [資料庫管理 Group5 萌物匯](https://youtu.be/BBZo2q6WNC4)
+* **Walkthrough:** [Shih-Chuan Tung MengWuHui Demo](https://drive.google.com/file/d/1PlyVm-kHe8xRpgzHhrYddblZbIfxJJaj/view?usp=sharing)
