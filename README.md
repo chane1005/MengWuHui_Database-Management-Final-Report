@@ -26,6 +26,9 @@ A PHP/MySQL pet adoption and rehoming web platform (**MengWuHui**) featuring ado
 ## 3. EER Diagram & Relational Schema
 
 ### Entities & Relationships (from EER Diagram)
+
+![EER Diagram](images/ER_diagram.png)
+
 * **Core Entities:**
   * `member`: `mid` (PK), `m_name`, `birthday`, `email`, `phone`, `location`, `confirm`, `public`, and composite/multivalued `info` (`account`, `password`).
   * `pet`: weak/keyed entity with `pid` (PK), `p_name`, `species`, `variety`, `gender`, `p_age`, `location`, `chip`, `vaccine`, `ligation`, `content`.
@@ -35,6 +38,9 @@ A PHP/MySQL pet adoption and rehoming web platform (**MengWuHui**) featuring ado
 * **Relationships:** `browse` (M:N with `freq`), `publish` (1:N), `adopt` (1:N), `provide` (1:N).
 
 ### Relational Schema Summary
+
+![Relational Schema Diagram](images/schema_diagram.png)
+
 * `info` (**mid**, *account*, password) $\rightarrow$ references `member(mid)`
 * `member` (**mid**, email, phone, m_name, birthday, location, public, confirm)
 * `pet` (**pid**, *mid*, vaccine, ligation, p_age, location, gender, chip, species, p_name, variety, content) $\rightarrow$ references `member(mid)`
